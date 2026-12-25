@@ -100,9 +100,9 @@ highlighted at build time. "Code" in the slash menu inserts a fence, in Kex unle
 
 | name           | default                  | used for |
 |----------------|--------------------------|----------|
-| `brandSub`     | `docs`                   | the small label after the site title |
+| `brandSub`     | `docs`                   | the small label after the site title, linking to the site root |
 | `homeLabel`    | `kex.run`                | header and footer link text |
-| `homeUrl`      | `https://kex.run/docs`   | header and footer link |
+| `homeUrl`      | `https://kex.run/docs`   | header and footer link, and the site title in the header |
 | `accent`       | `#8a4f0a`                | prose link colour (`--marq-accent`) |
 | `contentWidth` | `48` (rem)               | reading column width (`--marq-contentWidth`) |
 | `logo`         | none                     | image before the site title |

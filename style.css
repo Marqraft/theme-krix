@@ -269,6 +269,8 @@ h1, h2, h3, h4, h5 {
   letter-spacing: -0.02em;
 }
 
+a.brand-sub:hover { color: var(--muted); }
+
 .brand-sub {
   font-family: var(--font-mono);
   font-size: 11px;
