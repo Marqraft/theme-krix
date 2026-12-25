@@ -17,7 +17,7 @@
       "default": [
         {
           "label": "kex.run",
-          "url": "https://kex.run/docs"
+          "url": "https://www.kex.run"
         }
       ]
     },
@@ -71,7 +71,7 @@
       "name": "homeUrl",
       "label": "Home link URL",
       "type": "text",
-      "default": "https://kex.run/docs"
+      "default": "https://www.kex.run"
     },
     {
       "name": "accent",
