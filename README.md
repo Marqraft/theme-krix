@@ -57,8 +57,8 @@ signatures, trait tags); keep them in step with
 
 ## Header links
 
-After the version badge, the header carries ordinary links, starting with
-**kex.run ↗**. In `marq dev`, hover a link to rename it, point it at a page
+After the version badge, the header can carry ordinary links; there are none by
+default. In `marq dev`, hover a link to rename it, point it at a page
 or a URL, move or remove it; **+** adds one. The site stores them in
 `.marqraft/menus.json`. External links get an arrow.
 
