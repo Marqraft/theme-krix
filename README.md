@@ -57,8 +57,8 @@ signatures, trait tags); keep them in step with
 
 ## Header links
 
-After the version badge, the header carries ordinary links, starting with
-**kex.run ↗**. In `marq dev`, hover a link to rename it, point it at a page
+After the version badge, the header can carry ordinary links; there are none by
+default. In `marq dev`, hover a link to rename it, point it at a page
 or a URL, move or remove it; **+** adds one. The site stores them in
 `.marqraft/menus.json`. External links get an arrow.
 
@@ -100,9 +100,9 @@ highlighted at build time. "Code" in the slash menu inserts a fence, in Kex unle
 
 | name           | default                  | used for |
 |----------------|--------------------------|----------|
-| `brandSub`     | `docs`                   | the small label after the site title |
+| `brandSub`     | `docs`                   | the small label after the site title, linking to the site root |
 | `homeLabel`    | `kex.run`                | header and footer link text |
-| `homeUrl`      | `https://kex.run/docs`   | header and footer link |
+| `homeUrl`      | `https://www.kex.run`   | header and footer link, and the site title in the header |
 | `accent`       | `#8a4f0a`                | prose link colour (`--marq-accent`) |
 | `contentWidth` | `48` (rem)               | reading column width (`--marq-contentWidth`) |
 | `logo`         | none                     | image before the site title |

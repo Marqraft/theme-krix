@@ -48,8 +48,8 @@ end %>
   <body>
     <header class="top">
       <div class="wrap top-inner">
-        <a class="brand" href="/"><%== context["logo"].or("") %><%= context["siteTitle"].or("kex") %></a>
-        <span class="brand-sub"><%= settings["brandSub"].or("docs") %></span>
+        <a class="brand" href="<%= settings["homeUrl"].or("https://www.kex.run") %>"><%== context["logo"].or("") %><%= context["siteTitle"].or("kex") %></a>
+        <a class="brand-sub" href="/"><%= settings["brandSub"].or("docs") %></a>
         <nav class="top-nav" aria-label="Collections"><marqraft-content source="navigation" scope="collections"></marqraft-content></nav>
         <span class="spacer"></span>
         <button class="search-trigger" id="search" type="button" aria-label="Search documentation" data-index="<%= context["searchIndex"].or("") %>"><span>Search</span><kbd>/</kbd></button>
@@ -67,7 +67,7 @@ end %>
       </main>
     </div>
     <footer class="foot">
-      <div class="wrap">Built with Marqraft · <a href="<%= settings["homeUrl"].or("https://kex.run/docs") %>"><%= settings["homeLabel"].or("kex.run") %></a><nav class="foot-links" aria-label="More"><marqraft-content source="menu" menu="footer"></marqraft-content></nav></div>
+      <div class="wrap">Built with Marqraft · <a href="<%= settings["homeUrl"].or("https://www.kex.run") %>"><%= settings["homeLabel"].or("kex.run") %></a><nav class="foot-links" aria-label="More"><marqraft-content source="menu" menu="footer"></marqraft-content></nav></div>
     </footer>
   </body>
 </html>
