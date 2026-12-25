@@ -14,12 +14,7 @@
     {
       "id": "header",
       "label": "Header",
-      "default": [
-        {
-          "label": "kex.run",
-          "url": "https://www.kex.run"
-        }
-      ]
+      "default": []
     },
     {
       "id": "footer",
